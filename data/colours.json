@@ -1,0 +1,98 @@
+[
+ {
+  "jpj": "silver",
+  "name": "Silver",
+  "hex": "#c0c0c0",
+  "share": 0.2187
+ },
+ {
+  "jpj": "white",
+  "name": "White",
+  "hex": "#ffffff",
+  "share": 0.215
+ },
+ {
+  "jpj": "grey",
+  "name": "Grey",
+  "hex": "#808080",
+  "share": 0.1482
+ },
+ {
+  "jpj": "black",
+  "name": "Black",
+  "hex": "#111111",
+  "share": 0.1159
+ },
+ {
+  "jpj": "red",
+  "name": "Red",
+  "hex": "#c62828",
+  "share": 0.0942
+ },
+ {
+  "jpj": "blue",
+  "name": "Blue",
+  "hex": "#1e40af",
+  "share": 0.0763
+ },
+ {
+  "jpj": "brown",
+  "name": "Brown",
+  "hex": "#7b4a2a",
+  "share": 0.0288
+ },
+ {
+  "jpj": "green",
+  "name": "Green",
+  "hex": "#2e7d32",
+  "share": 0.0261
+ },
+ {
+  "jpj": "gold",
+  "name": "Gold",
+  "hex": "#d4af37",
+  "share": 0.0254
+ },
+ {
+  "jpj": "orange",
+  "name": "Orange",
+  "hex": "#ef6c00",
+  "share": 0.0138
+ },
+ {
+  "jpj": "purple",
+  "name": "Purple",
+  "hex": "#6a1b9a",
+  "share": 0.0126
+ },
+ {
+  "jpj": "yellow",
+  "name": "Yellow",
+  "hex": "#f9c80e",
+  "share": 0.0106
+ },
+ {
+  "jpj": "maroon",
+  "name": "Maroon",
+  "hex": "#800000",
+  "share": 0.0096
+ },
+ {
+  "jpj": "beige",
+  "name": "Beige",
+  "hex": "#e8dcc0",
+  "share": 0.0038
+ },
+ {
+  "jpj": "pink",
+  "name": "Pink",
+  "hex": "#e91e63",
+  "share": 0.0011
+ },
+ {
+  "jpj": "titanium",
+  "name": "Titanium",
+  "hex": "#878681",
+  "share": 0.0
+ }
+]

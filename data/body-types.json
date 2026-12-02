@@ -1,0 +1,35 @@
+{
+ "bodyTypes": [
+  "Sedan",
+  "Hatchback",
+  "SUV",
+  "MPV",
+  "Pickup",
+  "Van",
+  "Coupe",
+  "Convertible",
+  "Wagon"
+ ],
+ "jpjTypes": {
+  "motokar": {
+   "label": "Car (motokar)",
+   "bodyType": null
+  },
+  "jip": {
+   "label": "Jeep / SUV (jip)",
+   "bodyType": "SUV"
+  },
+  "motokar_pelbagai_utiliti": {
+   "label": "Multi-purpose vehicle (motokar pelbagai utiliti)",
+   "bodyType": "MPV"
+  },
+  "pick_up": {
+   "label": "Pick-up",
+   "bodyType": "Pickup"
+  },
+  "window_van": {
+   "label": "Window van",
+   "bodyType": "Van"
+  }
+ }
+}

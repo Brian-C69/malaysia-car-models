@@ -1,0 +1,990 @@
+make,model,body_type,body_type_source,jpj_type,registrations,first_year,last_year
+Perodua,Myvi,Hatchback,curated,motokar,1607859,2000,2026
+Perodua,Axia,Hatchback,curated,motokar,898276,2000,2026
+Perodua,Bezza,Sedan,curated,motokar,724926,2016,2026
+Perodua,Alza,MPV,jpj,motokar_pelbagai_utiliti,581977,2009,2026
+Perodua,Kancil,Hatchback,curated,motokar,450287,2000,2011
+Perodua,Viva,Hatchback,curated,motokar,448078,2000,2017
+Perodua,Ativa,SUV,jpj,jip,191831,2021,2026
+Perodua,Kelisa,Hatchback,curated,motokar,166581,2001,2023
+Perodua,Aruz,SUV,jpj,jip,150780,2019,2026
+Perodua,Kenari,Hatchback,curated,motokar,120876,2000,2022
+Perodua,Kembara,SUV,jpj,jip,60108,2000,2009
+Perodua,Traz,SUV,jpj,jip,17319,2025,2026
+Perodua,Rusa,Van,curated,window_van,12786,2000,2022
+Perodua,QV-E,Hatchback,curated,motokar,549,2025,2026
+Perodua,Nautica,SUV,jpj,jip,495,2008,2011
+Proton,Saga,Sedan,curated,motokar,1065134,2000,2026
+Proton,Wira,Sedan,curated,motokar,482671,2000,2017
+Proton,Persona,Sedan,curated,motokar,458647,2000,2026
+Proton,Iswara,Sedan,curated,motokar,370423,2000,2019
+Proton,Waja,Sedan,curated,motokar,295828,2000,2016
+Proton,Exora,MPV,jpj,motokar_pelbagai_utiliti,181291,2009,2026
+Proton,X50,SUV,jpj,jip,173430,2020,2026
+Proton,X70,SUV,jpj,jip,113668,2018,2026
+Proton,Iriz,Hatchback,curated,motokar,95050,2012,2026
+Proton,Gen2,Hatchback,curated,motokar,88722,2004,2013
+Proton,Preve,Sedan,curated,motokar,70497,2012,2020
+Proton,S70,Sedan,curated,motokar,62215,2023,2026
+Proton,Perdana,Sedan,curated,motokar,57955,2000,2023
+Proton,Satria,Hatchback,curated,motokar,32344,2000,2021
+Proton,Savvy,Hatchback,curated,motokar,27550,2005,2018
+Proton,Satria Neo,Hatchback,curated,motokar,27485,2003,2018
+Proton,e.MAS 5,Hatchback,curated,motokar,22802,2025,2026
+Proton,e.MAS 7,SUV,jpj,jip,20718,2025,2026
+Proton,Inspira,Sedan,curated,motokar,20328,2010,2016
+Proton,X90,SUV,jpj,jip,13817,2023,2026
+Proton,Ertiga,MPV,jpj,motokar_pelbagai_utiliti,11749,2016,2019
+Proton,Suprima S,Hatchback,curated,motokar,7173,2013,2019
+Proton,Arena,MPV,jpj,motokar_pelbagai_utiliti,4159,2002,2012
+Proton,Juara,MPV,curated,window_van,3414,2000,2012
+Proton,Tiara,Hatchback,curated,motokar,1796,2000,2004
+Proton,Putra,Coupe,curated,motokar,528,2000,2005
+Toyota,Vios,Sedan,curated,motokar,607610,2003,2026
+Toyota,Hilux,Pickup,jpj,pick_up,464049,2000,2026
+Toyota,Avanza,MPV,jpj,motokar_pelbagai_utiliti,178939,2004,2024
+Toyota,Camry,Sedan,curated,motokar,128193,2000,2026
+Toyota,Alphard,MPV,curated,window_van,122451,2001,2026
+Toyota,Corolla Altis,Sedan,curated,motokar,102309,2000,2026
+Toyota,Vellfire,MPV,curated,window_van,97853,2008,2026
+Toyota,Yaris,Hatchback,curated,motokar,90036,2006,2026
+Toyota,Innova,MPV,jpj,motokar_pelbagai_utiliti,85663,2001,2026
+Toyota,Corolla Cross,SUV,jpj,jip,79903,2021,2026
+Toyota,Estima,MPV,curated,window_van,72319,2000,2026
+Toyota,Harrier,SUV,jpj,jip,69893,2000,2026
+Toyota,Wish,MPV,jpj,motokar_pelbagai_utiliti,55997,2003,2026
+Toyota,Unser,MPV,jpj,motokar_pelbagai_utiliti,55340,2000,2007
+Toyota,Fortuner,SUV,jpj,jip,51694,2005,2026
+Toyota,Hiace,Van,curated,window_van,34922,2000,2026
+Toyota,Veloz,MPV,jpj,motokar_pelbagai_utiliti,30749,2022,2026
+Toyota,Rush,MPV,jpj,motokar_pelbagai_utiliti,29216,2005,2024
+Toyota,Land Cruiser,SUV,jpj,jip,19865,2000,2026
+Toyota,Prius,Hatchback,curated,motokar,14724,2002,2026
+Toyota,Voxy,MPV,curated,window_van,8741,2007,2026
+Toyota,Yaris Cross,SUV,jpj,jip,7685,2022,2026
+Toyota,C-HR,SUV,curated,motokar,7512,2008,2026
+Toyota,Land Cruiser Prado,SUV,jpj,jip,7423,2000,2026
+Toyota,Innova Zenix,MPV,jpj,motokar_pelbagai_utiliti,6724,2023,2026
+Toyota,RAV4,SUV,jpj,jip,6259,2000,2026
+Toyota,Sienta,MPV,curated,window_van,6127,2006,2026
+Toyota,Corolla,Sedan,curated,motokar,4052,2000,2026
+Toyota,Caldina,Wagon,curated,motokar,3802,2001,2022
+Toyota,Ipsum,MPV,jpj,motokar_pelbagai_utiliti,3768,2000,2023
+Toyota,Wald,MPV,jpj,motokar_pelbagai_utiliti,3190,2004,2024
+Toyota,Mark X,Sedan,curated,motokar,2817,2005,2026
+Toyota,86,Coupe,curated,motokar,2486,2012,2026
+Toyota,FJ Cruiser,SUV,jpj,jip,2186,2008,2024
+Toyota,Noah,MPV,curated,window_van,1908,2000,2026
+Toyota,GR86,Coupe,curated,motokar,1718,2022,2026
+Toyota,Supra,Coupe,curated,motokar,1055,2000,2026
+Toyota,Crown,Sedan,curated,motokar,881,2000,2026
+Toyota,Previa,MPV,curated,window_van,752,2000,2024
+Toyota,Celica,Coupe,curated,motokar,712,2000,2026
+Toyota,Nadia,MPV,jpj,motokar_pelbagai_utiliti,678,2000,2016
+Toyota,Tank,MPV,curated,window_van,494,2019,2026
+Toyota,Vanguard,SUV,jpj,jip,484,2009,2022
+Toyota,Corolla Spacio,MPV,jpj,motokar_pelbagai_utiliti,441,2000,2015
+Toyota,Altezza,Sedan,curated,motokar,425,2000,2021
+Toyota,Gaia,MPV,jpj,motokar_pelbagai_utiliti,404,2000,2022
+Toyota,Land Cruiser Cygnus,SUV,jpj,jip,344,2000,2013
+Toyota,Roomy,Van,jpj,window_van,292,2022,2026
+Toyota,Opa,,,motokar,278,2002,2013
+Toyota,MRS,,,motokar,252,2000,2025
+Toyota,Soarer,,,motokar,184,2001,2026
+Toyota,Voltz,MPV,jpj,motokar_pelbagai_utiliti,183,2003,2020
+Toyota,GranAce,Van,jpj,window_van,177,2021,2026
+Toyota,Isis,Van,jpj,window_van,154,2005,2023
+Toyota,Esquire,Van,jpj,window_van,146,2020,2026
+Toyota,Corona,,,motokar,141,2000,2018
+Toyota,Dyna,Pickup,jpj,pick_up,122,2000,2002
+Toyota,Ist,,,motokar,91,2003,2016
+Toyota,Kluger,SUV,jpj,jip,86,2001,2025
+Toyota,iQ,,,motokar,86,2010,2025
+Toyota,Vitz,,,motokar,84,2003,2026
+Toyota,Mark II,,,motokar,63,2000,2026
+Toyota,bZ4X,SUV,jpj,jip,61,2023,2026
+Toyota,Estima Lucida,Van,jpj,window_van,53,2000,2008
+Toyota,Aristo,,,motokar,51,2000,2017
+Toyota,TownAce,Van,jpj,window_van,42,2000,2018
+Toyota,Picnic,MPV,jpj,motokar_pelbagai_utiliti,40,2001,2025
+Toyota,Starlet,,,motokar,38,2000,2024
+Toyota,Tarago,Van,jpj,window_van,36,2001,2019
+Toyota,Copen,,,motokar,31,2022,2026
+Toyota,bB,,,motokar,31,2002,2024
+Toyota,Celsior,,,motokar,29,2000,2025
+Toyota,Cressida,,,motokar,28,2000,2008
+Toyota,Windom,,,motokar,24,2000,2016
+Toyota,Avensis,,,motokar,23,2003,2022
+Toyota,WiLL VS,,,motokar,22,2000,2008
+Toyota,Sprinter,,,motokar,21,2000,2026
+Toyota,Granvia,Van,jpj,window_van,20,2000,2004
+Toyota,Passo,,,motokar,19,2012,2022
+Toyota,Premio,,,motokar,19,2000,2015
+Toyota,MR2,,,motokar,18,2000,2026
+Toyota,Allion,,,motokar,17,2006,2023
+Toyota,Carina,,,motokar,17,2000,2017
+Toyota,Century,,,motokar,16,2008,2026
+Toyota,RegiusAce,Van,jpj,window_van,16,2003,2025
+Toyota,Corolla Levin,,,motokar,15,2001,2025
+Toyota,AE86,,,motokar,14,2000,2026
+Toyota,Chaser,,,motokar,14,2001,2018
+Toyota,Kijang,MPV,jpj,motokar_pelbagai_utiliti,14,2000,2018
+Toyota,Cresta,,,motokar,12,2000,2013
+Toyota,Mega Cruiser,Pickup,jpj,pick_up,11,2015,2018
+Toyota,Porte,,,motokar,11,2016,2025
+Honda,City,Sedan,curated,motokar,540676,2000,2026
+Honda,Civic,Sedan,curated,motokar,214447,2000,2026
+Honda,HR-V,SUV,curated,motokar,190272,2000,2026
+Honda,CR-V,SUV,jpj,jip,169562,2000,2026
+Honda,Jazz,Hatchback,curated,motokar,123858,2003,2026
+Honda,Accord,Sedan,curated,motokar,93468,2000,2026
+Honda,BR-V,MPV,jpj,motokar_pelbagai_utiliti,46589,2017,2022
+Honda,WR-V,SUV,curated,motokar,25182,2002,2026
+Honda,Stream,MPV,jpj,motokar_pelbagai_utiliti,17065,2001,2026
+Honda,Odyssey,MPV,jpj,motokar_pelbagai_utiliti,14894,2000,2026
+Honda,Insight,Sedan,curated,motokar,7407,2000,2026
+Honda,CR-Z,Coupe,curated,motokar,4860,2000,2023
+Honda,STEPWGN,MPV,curated,window_van,4408,2000,2026
+Honda,Freed,MPV,curated,window_van,2833,2010,2026
+Honda,N-Box,Hatchback,curated,window_van,2073,2014,2026
+Honda,Elysion,MPV,curated,window_van,942,2005,2023
+Honda,Integra,Sedan,curated,motokar,674,2000,2024
+Honda,Fit,Hatchback,curated,motokar,552,2002,2026
+Honda,Edix,MPV,curated,motokar,410,2005,2022
+Honda,Jade,MPV,jpj,motokar_pelbagai_utiliti,401,2003,2026
+Honda,e:N1,SUV,jpj,jip,298,2025,2026
+Honda,S660,,,motokar,156,2016,2026
+Honda,Prelude,,,motokar,143,2000,2026
+Honda,S2000,,,motokar,134,2000,2025
+Honda,Crossroad,SUV,jpj,jip,112,2009,2016
+Honda,LaGreat,Van,jpj,window_van,105,2000,2005
+Honda,Shuttle,MPV,jpj,motokar_pelbagai_utiliti,75,2002,2024
+Honda,NSX,,,motokar,68,2000,2026
+Honda,Airwave,,,motokar,44,2008,2026
+Honda,N-One,,,motokar,32,2022,2026
+Honda,Legend,,,motokar,30,2000,2024
+Honda,E Advance,,,motokar,29,2021,2025
+Honda,MDX,SUV,jpj,jip,26,2003,2015
+Honda,FR-V,,,motokar,23,2005,2024
+Honda,Inspire,,,motokar,23,2000,2022
+Honda,Civic Ferio,,,motokar,20,2000,2013
+Honda,CR-X,,,motokar,12,2000,2025
+Honda,Torneo,,,motokar,11,2004,2013
+Nissan,Almera,Sedan,curated,motokar,136504,2000,2026
+Nissan,Grand Livina,MPV,jpj,motokar_pelbagai_utiliti,88253,2007,2023
+Nissan,Navara,Pickup,jpj,pick_up,61581,2004,2026
+Nissan,X-Trail,SUV,jpj,jip,60637,2002,2026
+Nissan,Serena,MPV,curated,window_van,54927,2000,2026
+Nissan,Sentra,Sedan,curated,motokar,50291,2000,2024
+Nissan,Vanette,Van,curated,window_van,38451,2000,2011
+Nissan,Frontier,Pickup,jpj,pick_up,21556,2002,2026
+Nissan,Sylphy,Sedan,curated,motokar,17449,2008,2026
+Nissan,Teana,Sedan,curated,motokar,15420,2006,2026
+Nissan,Urvan,Van,curated,window_van,13687,2000,2022
+Nissan,Latio,Sedan,curated,motokar,11443,2007,2026
+Nissan,Cefiro,Sedan,curated,motokar,6505,2000,2026
+Nissan,Livina,MPV,curated,motokar,5662,2011,2018
+Nissan,Murano,SUV,jpj,jip,3438,2004,2026
+Nissan,Kicks,SUV,jpj,jip,1715,2022,2026
+Nissan,GT-R,Coupe,curated,motokar,1601,2007,2026
+Nissan,Fairlady,Coupe,curated,motokar,1454,2000,2026
+Nissan,Elgrand,MPV,curated,window_van,1236,2001,2026
+Nissan,Skyline,Sedan,curated,motokar,1116,2000,2026
+Nissan,Terrano,SUV,jpj,jip,846,2000,2014
+Nissan,Juke,SUV,curated,motokar,399,2011,2023
+Nissan,Silvia,Coupe,curated,motokar,323,2000,2024
+Nissan,March,,,motokar,272,2000,2026
+Nissan,AD Resort,,,motokar,226,2000,2024
+Nissan,Sunny,,,motokar,183,2000,2024
+Nissan,Leaf,,,motokar,164,2012,2026
+Nissan,Cube,,,motokar,122,2004,2026
+Nissan,Presage,Van,jpj,window_van,88,2004,2019
+Nissan,Bluebird,,,motokar,83,2000,2024
+Nissan,Liberty,Van,jpj,window_van,66,2002,2019
+Nissan,Dualis,,,motokar,57,2008,2023
+Nissan,370Z,,,motokar,53,2009,2018
+Nissan,NV200,Van,jpj,window_van,39,2000,2022
+Nissan,Cabstar,Pickup,jpj,pick_up,38,2000,2003
+Nissan,Pulsar,,,motokar,31,2000,2023
+Nissan,Tiida,,,motokar,28,2007,2016
+Nissan,Fairlady Z,,,motokar,26,2000,2026
+Nissan,200SX,,,motokar,22,2000,2014
+Nissan,King Cab,Pickup,jpj,pick_up,19,2011,2012
+Nissan,Primera,,,motokar,19,2001,2019
+Nissan,Prairie,Van,jpj,window_van,18,2002,2022
+Nissan,350Z,,,motokar,15,2004,2021
+Nissan,Note,,,motokar,14,2009,2024
+Nissan,Presea,,,motokar,11,2000,2015
+Nissan,Cedric,,,motokar,10,2000,2015
+Nissan,Patrol,SUV,jpj,jip,10,2001,2014
+Mitsubishi,Triton,Pickup,jpj,pick_up,145182,2000,2026
+Mitsubishi,Xpander,MPV,jpj,motokar_pelbagai_utiliti,57709,2020,2026
+Mitsubishi,Pajero,SUV,jpj,jip,14347,2000,2026
+Mitsubishi,ASX,SUV,curated,motokar,13449,2001,2023
+Mitsubishi,Lancer,Sedan,curated,motokar,10230,2000,2026
+Mitsubishi,Outlander,SUV,jpj,jip,8432,2000,2025
+Mitsubishi,Mirage,Hatchback,curated,motokar,5850,2000,2023
+Mitsubishi,Attrage,Sedan,curated,motokar,4619,2013,2023
+Mitsubishi,Grandis,MPV,jpj,motokar_pelbagai_utiliti,3762,2003,2026
+Mitsubishi,Xforce,SUV,jpj,jip,3680,2026,2026
+Mitsubishi,Airtrek,SUV,jpj,jip,1742,2001,2023
+Mitsubishi,Storm,Pickup,jpj,pick_up,853,2001,2006
+Mitsubishi,Chariot,MPV,jpj,motokar_pelbagai_utiliti,400,2000,2018
+Mitsubishi,Space,MPV,curated,window_van,369,2000,2021
+Mitsubishi,Delica,Van,curated,window_van,368,2000,2026
+Mitsubishi,Colt,,,motokar,210,2000,2026
+Mitsubishi,Fuso,Van,jpj,window_van,156,2000,2014
+Mitsubishi,Galant,,,motokar,150,2000,2025
+Mitsubishi,Wald,,,motokar,118,2005,2010
+Mitsubishi,FTO,,,motokar,28,2000,2022
+Mitsubishi,Dion,MPV,jpj,motokar_pelbagai_utiliti,24,2002,2013
+Mitsubishi,Shogun,SUV,jpj,jip,16,2008,2017
+Mitsubishi,GTO,,,motokar,11,2000,2023
+Mercedes Benz,E-Class,Sedan,curated,motokar,79289,2000,2026
+Mercedes Benz,C-Class,Sedan,curated,motokar,77225,2000,2026
+Mercedes Benz,A-Class,Hatchback,curated,motokar,23664,2000,2026
+Mercedes Benz,GLC,SUV,jpj,jip,22658,2016,2026
+Mercedes Benz,S-Class,Sedan,curated,motokar,16541,2000,2026
+Mercedes Benz,CLA,Sedan,curated,motokar,10853,2009,2026
+Mercedes Benz,GLA,SUV,jpj,jip,9754,2014,2026
+Mercedes Benz,B-Class,Hatchback,curated,motokar,4490,2000,2026
+Mercedes Benz,GLE,SUV,jpj,jip,3314,2015,2026
+Mercedes Benz,CLS,Sedan,curated,motokar,2563,2004,2026
+Mercedes Benz,SLK,Convertible,curated,motokar,2447,2000,2024
+Mercedes Benz,CLK,Coupe,curated,motokar,2086,2000,2026
+Mercedes Benz,G-Class,SUV,jpj,jip,1731,2004,2026
+Mercedes Benz,M-Class,SUV,jpj,jip,1170,2000,2025
+Mercedes Benz,GLB,SUV,jpj,jip,1149,2020,2026
+Mercedes Benz,Vito,Van,curated,window_van,743,2000,2026
+Mercedes Benz,EQE,Sedan,curated,motokar,717,2022,2026
+Mercedes Benz,EQS,Sedan,curated,motokar,654,2022,2026
+Mercedes Benz,SL-Class,Convertible,curated,motokar,654,2000,2026
+Mercedes Benz,MB140,Van,curated,window_van,585,2000,2022
+Mercedes Benz,R-Class,MPV,jpj,motokar_pelbagai_utiliti,531,2006,2026
+Mercedes Benz,EQA,SUV,jpj,jip,497,2022,2026
+Mercedes Benz,MB100,Van,curated,window_van,380,2000,2024
+Mercedes Benz,EQB,SUV,jpj,jip,256,2022,2025
+Mercedes Benz,V-Class,Van,jpj,window_van,248,2000,2026
+Mercedes Benz,EQC,SUV,jpj,jip,193,2022,2026
+Mercedes Benz,SLC,,,motokar,188,2007,2026
+Mercedes Benz,GT,,,motokar,179,2001,2026
+Mercedes Benz,Sprinter,Van,jpj,window_van,132,2005,2026
+Mercedes Benz,CL-Class,,,motokar,126,2000,2022
+Mercedes Benz,GLS,SUV,jpj,jip,94,2011,2026
+Mercedes Benz,GL-Class,SUV,jpj,jip,72,2007,2026
+Mercedes Benz,AMG GT,,,motokar,65,2004,2026
+Mercedes Benz,CLE,,,motokar,61,2007,2026
+Mercedes Benz,SLS,,,motokar,54,2010,2025
+Mercedes Benz,F-Class,Van,jpj,window_van,21,2002,2016
+Mercedes Benz,Vaneo,Van,jpj,window_van,21,2005,2014
+Mercedes Benz,Maybach S-Class,,,motokar,16,2003,2026
+Mercedes Benz,EQV,Van,jpj,window_van,15,2000,2026
+Mazda,CX-5,SUV,jpj,jip,86208,2002,2026
+Mazda,3,Sedan,curated,motokar,28618,2006,2026
+Mazda,CX-30,SUV,curated,motokar,17915,2019,2026
+Mazda,2,Hatchback,curated,motokar,17897,2010,2025
+Mazda,CX-8,SUV,jpj,jip,10988,2019,2026
+Mazda,CX-3,SUV,curated,motokar,10497,2015,2026
+Mazda,6,Sedan,curated,motokar,7002,2000,2026
+Mazda,BT-50,Pickup,jpj,pick_up,6393,2000,2026
+Mazda,Fighter,Pickup,jpj,pick_up,5484,2000,2026
+Mazda,MX-5,Convertible,curated,motokar,2013,2000,2026
+Mazda,Biante,MPV,curated,window_van,1956,2002,2021
+Mazda,5,MPV,curated,window_van,1695,2006,2026
+Mazda,CX-9,SUV,jpj,jip,1515,2001,2026
+Mazda,8,MPV,curated,window_van,1393,2009,2017
+Mazda,RX-8,Coupe,curated,motokar,1364,2000,2026
+Mazda,CX-60,SUV,jpj,jip,1274,2024,2026
+Mazda,CX-7,SUV,curated,motokar,1040,2007,2025
+Mazda,Premacy,MPV,jpj,motokar_pelbagai_utiliti,680,2002,2022
+Mazda,Tribute,Pickup,jpj,pick_up,560,2000,2019
+Mazda,MPV,MPV,curated,window_van,356,2000,2021
+Mazda,323,,,motokar,278,2000,2016
+Mazda,E2500,Van,jpj,window_van,194,2000,2006
+Mazda,E1800,Van,jpj,window_van,104,2001,2004
+Mazda,E2000,Van,jpj,window_van,96,2001,2003
+Mazda,RX-7,,,motokar,87,2000,2026
+Mazda,626,,,motokar,66,2000,2012
+Mazda,CX-80,SUV,jpj,jip,57,2026,2026
+Mazda,Familia,,,motokar,55,2000,2025
+Mazda,E1400,Van,jpj,window_van,53,2000,2025
+Mazda,Atenza,,,motokar,36,2005,2024
+Mazda,MX-30,,,motokar,35,2022,2025
+Mazda,Astina,,,motokar,33,2001,2018
+Mazda,7,Van,jpj,window_van,32,2010,2010
+Mazda,Axela,,,motokar,30,2005,2018
+Mazda,LANTIS,,,motokar,22,2000,2018
+Mazda,929,,,motokar,13,2000,2008
+Mazda,Demio,,,motokar,13,2005,2019
+BMW,3 Series,Sedan,curated,motokar,69092,2000,2026
+BMW,5 Series,Sedan,curated,motokar,48975,2000,2026
+BMW,X5,SUV,jpj,jip,16246,2001,2026
+BMW,X1,SUV,jpj,jip,13815,2010,2026
+BMW,X3,SUV,jpj,jip,10391,2004,2026
+BMW,7 Series,Sedan,curated,motokar,7228,2000,2026
+BMW,2 Series,Coupe,curated,motokar,6543,2005,2026
+BMW,X4,SUV,jpj,jip,5643,2004,2026
+BMW,1 Series,Hatchback,curated,motokar,3007,2004,2026
+BMW,X6,SUV,jpj,jip,2939,2008,2026
+BMW,iX,SUV,jpj,jip,2918,2022,2026
+BMW,4 Series,Coupe,curated,motokar,1984,2000,2026
+BMW,6 Series,Coupe,curated,motokar,1740,2004,2026
+BMW,iX1,SUV,jpj,jip,1320,2023,2026
+BMW,Z4,Convertible,curated,motokar,1269,2001,2026
+BMW,i5,Sedan,curated,motokar,1012,2023,2026
+BMW,i7,Sedan,curated,motokar,966,2022,2026
+BMW,i4,Sedan,curated,motokar,947,2022,2026
+BMW,iX2,SUV,jpj,jip,938,2024,2026
+BMW,X7,SUV,jpj,jip,715,2019,2026
+BMW,iX3,SUV,jpj,jip,557,2022,2026
+BMW,8 Series,,,motokar,228,2000,2026
+BMW,X2,SUV,jpj,jip,177,2018,2026
+BMW,Z3,,,motokar,161,2000,2019
+BMW,i8,,,motokar,159,2015,2025
+BMW,i3,,,motokar,45,2017,2023
+BMW,XM,SUV,jpj,jip,32,2023,2026
+Ford,Ranger,Pickup,jpj,pick_up,118835,2000,2026
+Ford,Fiesta,Hatchback,curated,motokar,16067,2003,2020
+Ford,Focus,Hatchback,curated,motokar,5682,2000,2025
+Ford,Econovan,Van,curated,window_van,3605,2000,2009
+Ford,Everest,SUV,jpj,jip,2807,2003,2026
+Ford,Escape,SUV,jpj,jip,2658,2001,2017
+Ford,Mustang,Coupe,curated,motokar,2156,2001,2026
+Ford,Courier,Pickup,jpj,pick_up,2013,2000,2015
+Ford,Kuga,SUV,jpj,jip,1763,2013,2025
+Ford,Ecosport,SUV,jpj,jip,1541,2014,2018
+Ford,Laser,Sedan,curated,motokar,1428,2000,2020
+Ford,Spectron,Van,curated,window_van,809,2000,2003
+Ford,Transit,Van,curated,window_van,652,2000,2018
+Ford,Mondeo,Sedan,curated,motokar,428,2002,2023
+Ford,S-Max,MPV,jpj,motokar_pelbagai_utiliti,317,2009,2021
+Ford,Telstar,,,motokar,178,2000,2012
+Ford,Lynx,,,motokar,97,2000,2012
+Ford,F-Series,Pickup,jpj,pick_up,45,2002,2026
+Ford,Festiva,,,motokar,19,2004,2007
+Ford,Ghia,,,motokar,19,2004,2010
+Ford,Model T,,,motokar,14,2003,2026
+Naza,Citra,MPV,jpj,motokar_pelbagai_utiliti,49635,2005,2013
+Naza,Ria,MPV,curated,window_van,34351,2003,2019
+Naza,Forte,Sedan,curated,motokar,21914,2008,2018
+Naza,Sutera,Hatchback,curated,motokar,9570,2006,2011
+Naza,Suria,Hatchback,curated,motokar,8788,2006,2010
+Naza,Bestari,Hatchback,curated,motokar,5070,2006,2012
+Naza,Sorento,SUV,jpj,jip,4737,2005,2015
+Naza,Citra II Rondo,MPV,jpj,motokar_pelbagai_utiliti,3528,2008,2013
+Naza,Picanto,Hatchback,curated,motokar,1760,2006,2012
+Naza,Spectra,,,motokar,24,2004,2005
+Isuzu,D-Max,Pickup,jpj,pick_up,103334,2000,2026
+Isuzu,Invader,Pickup,jpj,pick_up,17058,2000,2026
+Isuzu,Trooper,SUV,jpj,jip,1290,2000,2022
+Isuzu,MU-X,SUV,jpj,jip,974,2015,2020
+Isuzu,Rodeo,Pickup,jpj,pick_up,201,2000,2007
+Isuzu,Fargo,Van,jpj,window_van,23,2000,2022
+Isuzu,Bighorn,SUV,jpj,jip,12,2000,2013
+Kia,Spectra,Sedan,curated,motokar,33715,2001,2014
+Kia,Sportage,SUV,jpj,jip,12178,2000,2026
+Kia,Cerato,Sedan,curated,motokar,11873,2009,2026
+Kia,Rio,Hatchback,curated,motokar,11362,2001,2023
+Kia,Picanto,Hatchback,curated,motokar,10940,2004,2024
+Kia,Carnival,MPV,curated,window_van,10428,2000,2026
+Kia,Pregio,Van,curated,window_van,9877,2002,2026
+Kia,Optima,Sedan,curated,motokar,8888,2002,2024
+Kia,Sorento,SUV,jpj,jip,6725,2003,2026
+Kia,Carens,MPV,jpj,motokar_pelbagai_utiliti,4591,2001,2023
+Kia,Sephia,Sedan,curated,motokar,1157,2000,2003
+Kia,Forte,Sedan,curated,motokar,701,2009,2013
+Kia,EV6,SUV,jpj,jip,120,2022,2025
+Kia,Seltos,SUV,jpj,jip,91,2021,2022
+Kia,Ria,Van,jpj,window_van,75,2003,2005
+Kia,EV9,SUV,jpj,jip,61,2023,2026
+Kia,Koup,,,motokar,36,2015,2017
+Kia,Stinger,,,motokar,20,2018,2023
+Kia,Ceres,Pickup,jpj,pick_up,12,2000,2002
+Kia,Niro,,,motokar,11,2023,2025
+Kia,Rocsta,SUV,jpj,jip,10,2000,2012
+Hyundai,Sonata,Sedan,curated,motokar,16990,2000,2024
+Hyundai,Accent,Sedan,curated,motokar,16854,2000,2020
+Hyundai,Grand Starex,Van,curated,window_van,14898,2008,2022
+Hyundai,Getz,Hatchback,curated,motokar,13540,2003,2021
+Hyundai,Elantra,Sedan,curated,motokar,11652,2000,2023
+Hyundai,Tucson,SUV,jpj,jip,10714,2004,2026
+Hyundai,Matrix,MPV,jpj,motokar_pelbagai_utiliti,9240,2001,2020
+Hyundai,Trajet,MPV,jpj,motokar_pelbagai_utiliti,2648,2000,2026
+Hyundai,Staria,MPV,curated,window_van,2411,2022,2026
+Hyundai,Ioniq,Hatchback,curated,motokar,1981,2016,2020
+Hyundai,Atos,Hatchback,curated,motokar,1644,2000,2009
+Hyundai,i10,Hatchback,curated,motokar,894,2008,2010
+Hyundai,Veloster,Hatchback,curated,motokar,727,2012,2018
+Hyundai,Kona,SUV,jpj,jip,504,2020,2023
+Hyundai,i40,Sedan,curated,motokar,471,2013,2020
+Hyundai,Santa Fe,SUV,jpj,jip,454,2001,2026
+Hyundai,Coupe,Coupe,curated,motokar,392,2000,2022
+Hyundai,Ioniq 5,SUV,jpj,jip,348,2022,2025
+Hyundai,Ioniq 6,,,motokar,222,2023,2026
+Hyundai,Creta,SUV,jpj,jip,202,2023,2025
+Hyundai,i30,,,motokar,202,2008,2023
+Hyundai,Grandeur,,,motokar,198,2000,2009
+Hyundai,Palisade,SUV,jpj,jip,79,2022,2025
+Hyundai,Stargazer,MPV,jpj,motokar_pelbagai_utiliti,61,2026,2026
+Hyundai,Azera,,,motokar,21,2005,2014
+Volkswagen,Polo,Hatchback,curated,motokar,20589,2002,2026
+Volkswagen,Tiguan,SUV,jpj,jip,16044,2008,2026
+Volkswagen,Passat,Sedan,curated,motokar,15461,2000,2023
+Volkswagen,Golf,Hatchback,curated,motokar,14265,2000,2026
+Volkswagen,Beetle,Hatchback,curated,motokar,6665,2000,2026
+Volkswagen,Jetta,Sedan,curated,motokar,6607,2002,2025
+Volkswagen,Vento,Sedan,curated,motokar,5580,2000,2021
+Volkswagen,Arteon,Sedan,curated,motokar,1844,2020,2026
+Volkswagen,Scirocco,Coupe,curated,motokar,1650,2009,2025
+Volkswagen,CC,Sedan,curated,motokar,1632,2012,2016
+Volkswagen,Touareg,SUV,jpj,jip,1284,2004,2026
+Volkswagen,Touran,MPV,jpj,motokar_pelbagai_utiliti,1223,2005,2026
+Volkswagen,New Beetle,Hatchback,curated,motokar,839,2000,2021
+Volkswagen,Sharan,MPV,curated,window_van,777,2000,2017
+Volkswagen,Eos,Convertible,curated,motokar,320,2008,2015
+Volkswagen,Tayron,SUV,jpj,jip,229,2026,2026
+Volkswagen,CrossPolo,,,motokar,35,2007,2010
+Volkswagen,Karmann Ghia,,,motokar,21,2002,2026
+Volkswagen,Kombi,Van,jpj,window_van,19,2013,2026
+Volkswagen,Caravelle,Van,jpj,window_van,13,2006,2018
+Volkswagen,Bora,,,motokar,11,2001,2013
+Volkswagen,Transporter,Van,jpj,window_van,11,2005,2022
+Chery,Jaecoo J7,SUV,jpj,jip,24209,2023,2026
+Chery,Omoda 5,SUV,jpj,jip,17632,2023,2026
+Chery,Tiggo 7 Pro,SUV,jpj,jip,8384,2024,2026
+Chery,Omoda 9,SUV,jpj,jip,7459,2024,2026
+Chery,Eastar,MPV,jpj,motokar_pelbagai_utiliti,7417,2010,2019
+Chery,Tiggo Cross,SUV,jpj,jip,6628,2025,2026
+Chery,Jaecoo J5,SUV,jpj,jip,4772,2026,2026
+Chery,Tiggo 8 Pro,SUV,jpj,jip,3259,2023,2026
+Chery,B14,MPV,jpj,motokar_pelbagai_utiliti,2775,2007,2023
+Chery,iCaur V23,SUV,jpj,jip,2507,2025,2026
+Chery,iCaur 03,SUV,jpj,jip,2333,2025,2026
+Chery,Tiggo 7,SUV,jpj,jip,1641,2025,2026
+Chery,Jaecoo J8,SUV,jpj,jip,1269,2025,2026
+Chery,Tiggo 8,SUV,jpj,jip,865,2025,2026
+Chery,T11,SUV,jpj,jip,627,2007,2021
+Chery,A11,SUV,jpj,jip,502,2009,2012
+Chery,Transcom,Van,curated,window_van,499,2011,2017
+Chery,QQ3,Hatchback,curated,motokar,407,2006,2014
+Chery,A160,Sedan,curated,motokar,353,2005,2011
+Chery,Tiggo 9,SUV,jpj,jip,102,2025,2026
+Chery,A200,,,motokar,57,2009,2015
+Chery,QQ,,,motokar,38,2006,2012
+Chery,Alado,,,motokar,31,2005,2009
+Inokom,Atos,Hatchback,curated,motokar,41155,2002,2012
+Inokom,Matrix,MPV,curated,motokar,18468,2004,2013
+Inokom,Elantra,Sedan,curated,motokar,11575,2004,2021
+Inokom,i10,Hatchback,curated,motokar,7351,2011,2019
+Inokom,Santa Fe,SUV,jpj,jip,7123,2007,2018
+Inokom,Getz,Hatchback,curated,motokar,6359,2006,2013
+Inokom,Permas,Van,jpj,window_van,197,2000,2024
+Inokom,Lorimas,Pickup,jpj,pick_up,13,2001,2005
+Suzuki,Swift,Hatchback,curated,motokar,40953,2001,2026
+Suzuki,SX4,Hatchback,curated,motokar,4462,2007,2017
+Suzuki,Jimny,SUV,jpj,jip,3031,2000,2026
+Suzuki,Alto,Hatchback,curated,motokar,2783,2010,2026
+Suzuki,Grand Vitara,SUV,jpj,jip,2709,2000,2024
+Suzuki,Jimny Sierra,SUV,jpj,jip,2219,2000,2026
+Suzuki,ERV,Van,curated,window_van,1674,2001,2023
+Suzuki,APV,Van,curated,window_van,1208,2005,2016
+Suzuki,Vitara,SUV,jpj,jip,1146,2000,2026
+Suzuki,Solio,Hatchback,curated,motokar,303,2003,2023
+Suzuki,Ignis,,,motokar,281,2004,2020
+Suzuki,Aerio,,,motokar,151,2003,2014
+Suzuki,Escudo,SUV,jpj,jip,148,2000,2014
+Suzuki,Kizashi,,,motokar,145,2011,2015
+Suzuki,Futura,Pickup,jpj,pick_up,138,2000,2002
+Suzuki,Liana,MPV,jpj,motokar_pelbagai_utiliti,71,2001,2014
+Suzuki,Fronx,,,motokar,30,2025,2026
+Suzuki,Jimny Nomade,SUV,jpj,jip,27,2026,2026
+Suzuki,Hustler,SUV,jpj,jip,16,2022,2026
+Lexus,RX,SUV,jpj,jip,25344,2003,2026
+Lexus,NX,SUV,jpj,jip,9662,2015,2026
+Lexus,ES,Sedan,curated,motokar,3612,2000,2026
+Lexus,CT,Hatchback,curated,motokar,3058,2011,2025
+Lexus,IS,Sedan,curated,motokar,2926,2006,2026
+Lexus,LX,SUV,jpj,jip,2276,2000,2026
+Lexus,GS,Sedan,curated,motokar,908,2003,2025
+Lexus,UX,SUV,curated,motokar,902,2019,2026
+Lexus,LBX,SUV,jpj,jip,826,2024,2026
+Lexus,LS,Sedan,curated,motokar,505,2000,2026
+Lexus,LM,MPV,curated,window_van,306,2021,2026
+Lexus,RZ,SUV,jpj,jip,199,2001,2026
+Lexus,RC,,,motokar,170,2014,2026
+Lexus,LC,,,motokar,135,2017,2026
+Lexus,ZX,SUV,jpj,jip,50,2023,2026
+Lexus,GX,SUV,jpj,jip,26,2006,2026
+Lexus,SC,,,motokar,17,2003,2020
+Peugeot,3008,SUV,jpj,jip,9225,2010,2026
+Peugeot,308,Hatchback,curated,motokar,6969,2008,2022
+Peugeot,408,Sedan,curated,motokar,5959,2012,2026
+Peugeot,208,Hatchback,curated,motokar,5939,2013,2020
+Peugeot,207,Hatchback,curated,motokar,3811,2008,2014
+Peugeot,508,Sedan,curated,motokar,3517,2011,2019
+Peugeot,2008,SUV,jpj,jip,3116,2013,2026
+Peugeot,5008,SUV,jpj,jip,2790,2011,2026
+Peugeot,407,Sedan,curated,motokar,2208,2004,2018
+Peugeot,206,Hatchback,curated,motokar,1024,2000,2014
+Peugeot,307,Hatchback,curated,motokar,797,2002,2018
+Peugeot,RCZ,Coupe,curated,motokar,502,2010,2015
+Peugeot,406,Sedan,curated,motokar,476,2000,2007
+Peugeot,Landtrek,Pickup,jpj,pick_up,200,2023,2026
+Peugeot,306,,,motokar,174,2000,2007
+Peugeot,806,Van,jpj,window_van,132,2000,2015
+Peugeot,Traveller,Van,jpj,window_van,119,2017,2018
+Peugeot,Partner,Van,jpj,window_van,45,2003,2005
+Peugeot,607,,,motokar,42,2001,2014
+Peugeot,405,,,motokar,26,2000,2009
+BYD,Atto 3,SUV,jpj,jip,13624,2022,2026
+BYD,Sealion,SUV,jpj,jip,6794,2024,2026
+BYD,Seal,Sedan,curated,motokar,4250,2024,2026
+BYD,M6,MPV,jpj,motokar_pelbagai_utiliti,2881,2024,2026
+BYD,Dolphin,Hatchback,curated,motokar,2831,2023,2025
+BYD,Atto 2,SUV,jpj,jip,2798,2025,2026
+BYD,Seal 6,Sedan,curated,motokar,2717,2025,2026
+Subaru,XV,SUV,jpj,jip,19734,2013,2026
+Subaru,Forester,SUV,jpj,jip,12506,2000,2026
+Subaru,Impreza,Sedan,curated,motokar,1851,2000,2026
+Subaru,BRZ,Coupe,curated,motokar,868,2000,2026
+Subaru,WRX,,,motokar,288,2006,2026
+Subaru,Legacy,,,motokar,266,2000,2026
+Subaru,Levorg,,,motokar,185,2016,2026
+Subaru,Outback,SUV,jpj,jip,85,2005,2026
+Subaru,EXIGA,SUV,jpj,jip,26,2011,2025
+Subaru,Sumo,Van,jpj,window_van,23,2000,2006
+Volvo,XC90,SUV,jpj,jip,7441,2003,2026
+Volvo,XC60,SUV,jpj,jip,6631,2009,2026
+Volvo,XC40,SUV,jpj,jip,4421,2018,2026
+Volvo,S60,Sedan,curated,motokar,3375,2001,2026
+Volvo,S40,Sedan,curated,motokar,2942,2000,2024
+Volvo,S80,Sedan,curated,motokar,2605,2000,2026
+Volvo,V40,Hatchback,curated,motokar,1750,2000,2018
+Volvo,S90,Sedan,curated,motokar,776,2002,2025
+Volvo,EX30,SUV,jpj,jip,629,2024,2026
+Volvo,C40,SUV,jpj,jip,557,2022,2025
+Volvo,S70,Sedan,curated,motokar,488,2000,2012
+Volvo,V60,Wagon,curated,motokar,435,2011,2026
+Volvo,V50,Wagon,curated,motokar,413,2005,2024
+Volvo,EC40,SUV,jpj,jip,267,2025,2026
+Volvo,V70,,,motokar,246,2000,2023
+Volvo,EX90,SUV,jpj,jip,151,2025,2026
+Volvo,ES90,,,motokar,116,2026,2026
+Volvo,940,,,motokar,113,2000,2012
+Volvo,850,,,motokar,69,2000,2012
+Volvo,C30,,,motokar,44,2001,2026
+Volvo,740,,,motokar,32,2000,2017
+Volvo,C70,,,motokar,32,2000,2023
+Volvo,240,,,motokar,22,2001,2006
+Volvo,V90,,,motokar,17,2017,2024
+Mini,Cooper,Hatchback,curated,motokar,11871,2002,2026
+Mini,Countryman,SUV,curated,motokar,10184,2006,2026
+Mini,John Cooper Works,Hatchback,curated,motokar,2068,2008,2026
+Mini,Clubman,Wagon,curated,motokar,1803,2008,2026
+Mini,Aceman,SUV,jpj,jip,479,2024,2026
+Mini,One,Hatchback,curated,motokar,441,2002,2026
+Mini,Convertible,Convertible,curated,motokar,355,2005,2026
+Mini,Paceman,,,motokar,144,2013,2022
+Audi,A4,Sedan,curated,motokar,5327,2000,2026
+Audi,Q5,SUV,jpj,jip,3671,2009,2026
+Audi,A6,Sedan,curated,motokar,3581,2000,2026
+Audi,Q7,SUV,jpj,jip,3035,2007,2026
+Audi,TT,Coupe,curated,motokar,2941,2000,2026
+Audi,A5,Coupe,curated,motokar,2723,2010,2026
+Audi,Q3,SUV,jpj,jip,1217,2012,2026
+Audi,A3,Hatchback,curated,motokar,901,2001,2026
+Audi,A8,Sedan,curated,motokar,438,2000,2026
+Audi,A7,Sedan,curated,motokar,437,2011,2026
+Audi,Q8,SUV,jpj,jip,437,2019,2026
+Audi,S5,Coupe,curated,motokar,345,2010,2026
+Audi,R8,,,motokar,278,2008,2026
+Audi,RS3,,,motokar,217,2012,2026
+Audi,S4,,,motokar,196,2004,2024
+Audi,TT S,,,motokar,196,2010,2026
+Audi,RS6,,,motokar,152,2009,2026
+Audi,A1,,,motokar,117,2011,2024
+Audi,E-tron,,,motokar,75,2021,2026
+Audi,Q2,,,motokar,72,2019,2023
+Audi,S3,,,motokar,61,2009,2026
+Audi,RS e-tron GT,,,motokar,50,2023,2025
+Audi,RS5,,,motokar,49,2011,2024
+Audi,A3 Sedan,,,motokar,48,2016,2026
+Audi,RS4,,,motokar,45,2001,2026
+Audi,RS Q8,SUV,jpj,jip,41,2021,2026
+Audi,TT RS,,,motokar,39,2019,2023
+Audi,100,,,motokar,38,2000,2012
+Audi,S5 Sportback,,,motokar,32,2010,2025
+Audi,RS7,,,motokar,28,2015,2026
+Audi,S8,,,motokar,24,2001,2026
+Audi,RS Q3,SUV,jpj,jip,18,2021,2026
+Audi,S7,,,motokar,17,2013,2026
+Audi,A5 Sportback,,,motokar,15,2013,2024
+Audi,S6,,,motokar,13,2003,2022
+Audi,R8 Spyder,,,motokar,12,2011,2024
+Porsche,Cayenne,SUV,jpj,jip,9805,2003,2026
+Porsche,Macan,SUV,jpj,jip,4948,2014,2026
+Porsche,911 Carrera,Coupe,curated,motokar,2638,2000,2026
+Porsche,718 Cayman,Coupe,curated,motokar,2280,2006,2026
+Porsche,Taycan,Sedan,curated,motokar,1721,2020,2026
+Porsche,Panamera,Sedan,curated,motokar,1630,2009,2026
+Porsche,718 Boxster,Convertible,curated,motokar,666,2000,2026
+Porsche,911 Turbo,Coupe,curated,motokar,562,2001,2026
+Porsche,Cayman,Coupe,curated,motokar,445,2006,2023
+Porsche,911 GT3,Coupe,curated,motokar,429,2001,2026
+Porsche,911,,,motokar,181,2000,2026
+Porsche,Boxster,,,motokar,160,2000,2024
+Porsche,911 Targa,,,motokar,72,2003,2026
+Porsche,911 GT2RS,,,motokar,61,2018,2026
+Porsche,718 Spyder,,,motokar,55,2012,2026
+Porsche,911 GT2,,,motokar,22,2002,2014
+Porsche,356,,,motokar,14,2003,2022
+Porsche,944,,,motokar,10,2002,2025
+Chevrolet,Aveo,Hatchback,curated,motokar,6939,2003,2024
+Chevrolet,Optra,Sedan,curated,motokar,6419,2003,2024
+Chevrolet,Colorado,Pickup,jpj,pick_up,3814,2012,2020
+Chevrolet,Cruze,Sedan,curated,motokar,2584,2005,2025
+Chevrolet,Nabira,MPV,jpj,motokar_pelbagai_utiliti,2009,2003,2009
+Chevrolet,Captiva,SUV,jpj,jip,1928,2007,2022
+Chevrolet,Sonic,Sedan,curated,motokar,588,2013,2022
+Chevrolet,Orlando,MPV,jpj,motokar_pelbagai_utiliti,555,2013,2024
+Chevrolet,Malibu,Sedan,curated,motokar,368,2014,2021
+Chevrolet,Spark,Hatchback,curated,motokar,322,2005,2008
+Chevrolet,Camaro,,,motokar,57,2010,2026
+Chevrolet,Corvette,,,motokar,55,2001,2026
+Chevrolet,Lumina,,,motokar,28,2003,2009
+Great Wall,Haval H6,SUV,jpj,jip,8455,2016,2026
+Great Wall,Haval H1,SUV,jpj,jip,2152,2017,2024
+Great Wall,Wey G9,MPV,curated,window_van,2122,2026,2026
+Great Wall,Haval M4,SUV,jpj,jip,2104,2014,2020
+Great Wall,Ora,Hatchback,curated,motokar,2022,2021,2026
+Great Wall,Haval H2,SUV,jpj,jip,1177,2016,2022
+Great Wall,Tank 300,SUV,jpj,jip,1120,2024,2026
+Great Wall,Wingle,Pickup,jpj,pick_up,981,2010,2019
+Great Wall,Tank 500,SUV,jpj,jip,432,2025,2026
+Great Wall,Haval H5,SUV,jpj,jip,75,2011,2018
+Great Wall,Poer,Pickup,jpj,pick_up,57,2021,2024
+Great Wall,Haval H9,SUV,jpj,jip,21,2018,2022
+Tesla,Model 3,Sedan,curated,motokar,9724,2020,2026
+Tesla,Model Y,SUV,curated,motokar,9365,2022,2026
+Tesla,Model X,SUV,jpj,jip,64,2018,2025
+Tesla,Model S,,,motokar,48,2015,2024
+Land Rover,Defender,SUV,jpj,jip,4965,2000,2026
+Land Rover,Range Rover Evoque,SUV,jpj,jip,3463,2011,2026
+Land Rover,Range Rover Sport,SUV,jpj,jip,2638,2006,2026
+Land Rover,Range Rover,SUV,jpj,jip,1932,2000,2026
+Land Rover,Freelander,SUV,jpj,jip,1433,2000,2017
+Land Rover,Range Rover Velar,SUV,jpj,jip,1427,2018,2026
+Land Rover,Discovery,SUV,jpj,jip,1181,2000,2026
+Land Rover,Range Rover Vogue,SUV,jpj,jip,554,2003,2026
+Land Rover,Series III,SUV,jpj,jip,95,2000,2026
+Jetour,T2,SUV,jpj,jip,6251,2024,2026
+Jetour,Dashing,SUV,jpj,jip,4838,2024,2026
+Jetour,VT9,SUV,jpj,jip,1404,2025,2026
+Jetour,T1,SUV,jpj,jip,1283,2025,2026
+Renault,Captur,SUV,jpj,jip,3431,2015,2021
+Renault,Kangoo,Van,curated,window_van,2302,2000,2012
+Renault,Fluence,Sedan,curated,motokar,937,2014,2018
+Renault,Koleos,SUV,jpj,jip,870,2010,2025
+Renault,Scenic,MPV,jpj,motokar_pelbagai_utiliti,859,2000,2020
+Renault,Enviro 2000,MPV,jpj,motokar_pelbagai_utiliti,537,2000,2008
+Renault,Megane,,,motokar,269,2000,2026
+Renault,Espace,MPV,jpj,motokar_pelbagai_utiliti,161,2000,2012
+Renault,Clio,,,motokar,153,2007,2018
+Renault,Grand Scenic,MPV,jpj,motokar_pelbagai_utiliti,110,2002,2016
+Renault,Grand Espace,MPV,jpj,motokar_pelbagai_utiliti,71,2001,2013
+Renault,Zoe,,,motokar,66,2014,2024
+Renault,Twizy,,,motokar,45,2014,2026
+Renault,Megane CC,,,motokar,16,2008,2011
+Renault,Laguna Coupe,,,motokar,11,2010,2012
+Ssangyong,Rexton,SUV,jpj,jip,5120,2002,2020
+Ssangyong,Stavic,MPV,jpj,motokar_pelbagai_utiliti,1737,2004,2024
+Ssangyong,Actyon,Pickup,jpj,pick_up,568,2007,2015
+Ssangyong,Kyron,SUV,jpj,jip,524,2006,2010
+Ssangyong,Chairman,,,motokar,267,2002,2013
+Ssangyong,Musso,SUV,jpj,jip,146,2000,2006
+Zeekr,7X,SUV,jpj,jip,4575,2025,2026
+Zeekr,009,MPV,curated,window_van,1456,2024,2026
+Zeekr,X,SUV,jpj,jip,336,2024,2026
+Citroen,Xsara Picasso,MPV,curated,motokar,1218,2000,2010
+Citroen,Xsara,Hatchback,curated,motokar,650,2000,2008
+Citroen,Berlingo,Van,curated,window_van,567,2001,2007
+Citroen,Evasion,MPV,curated,window_van,516,2000,2007
+Citroen,C5,Sedan,curated,motokar,473,2001,2023
+Citroen,DS5,Hatchback,curated,motokar,419,2013,2019
+Citroen,C4,Hatchback,curated,motokar,355,2005,2024
+Citroen,C3,,,motokar,298,2003,2021
+Citroen,C4 Grand Picasso,MPV,jpj,motokar_pelbagai_utiliti,285,2008,2026
+Citroen,C8,Van,jpj,window_van,186,2003,2018
+Citroen,DS3,,,motokar,145,2014,2020
+Citroen,DS4,,,motokar,140,2013,2016
+Citroen,Xantia,,,motokar,121,2000,2022
+Citroen,ZX,,,motokar,31,2000,2001
+Citroen,C2,,,motokar,10,2005,2009
+MG,MG5,Sedan,curated,motokar,2371,2024,2026
+MG,MG4,Hatchback,curated,motokar,1284,2024,2026
+MG,S5,SUV,jpj,jip,810,2025,2026
+MG,MG HS,SUV,jpj,jip,451,2024,2026
+MG,Cyberster,,,motokar,150,2025,2026
+MG,ZS,,,motokar,119,2022,2026
+MG,ZS EV,SUV,jpj,jip,13,2022,2025
+MG,MGA,,,motokar,11,2004,2022
+Cam,Placer-X,Van,curated,window_van,3371,2010,2026
+Cam,Kingo,Van,curated,window_van,1529,2019,2026
+Weststar Maxus,G10,MPV,curated,window_van,1906,2015,2026
+Weststar Maxus,V80,Van,curated,window_van,1572,2012,2026
+Weststar Maxus,T60,Pickup,jpj,pick_up,293,2019,2026
+Weststar Maxus,T90,Pickup,jpj,pick_up,267,2023,2026
+Weststar Maxus,LDV,Van,jpj,window_van,218,2007,2019
+Weststar Maxus,MIFA 9,Van,jpj,window_van,79,2023,2026
+Weststar Maxus,SV61,Van,jpj,window_van,38,2020,2020
+Foton,View,Van,curated,window_van,4014,2012,2026
+Foton,Tunland,Pickup,jpj,pick_up,20,2026,2026
+Xpeng,G6,SUV,jpj,jip,2041,2024,2026
+Xpeng,X9,MPV,curated,window_van,1036,2024,2026
+GAC,GS3,SUV,jpj,jip,2333,2022,2026
+GAC,Emkoo,SUV,jpj,jip,535,2024,2026
+GAC,M8,Van,jpj,window_van,62,2024,2026
+Smart,Brabus,SUV,jpj,jip,1426,2005,2026
+Smart,Forfour,Hatchback,curated,motokar,684,2005,2024
+Smart,Fortwo,,,motokar,266,2005,2024
+Smart,City,,,motokar,256,2004,2010
+Smart,Roadster,,,motokar,114,2005,2011
+Smart,Passion,,,motokar,18,2005,2008
+Smart,Cabrio,,,motokar,11,2004,2006
+Jaguar,XJ,Sedan,curated,motokar,804,2000,2026
+Jaguar,XF,Sedan,curated,motokar,723,2008,2026
+Jaguar,S-Type,Sedan,curated,motokar,366,2000,2023
+Jaguar,X-Type,,,motokar,222,2001,2024
+Jaguar,F-Pace,SUV,jpj,jip,144,2016,2026
+Jaguar,XE,,,motokar,86,2016,2025
+Jaguar,XK,,,motokar,85,2000,2024
+Jaguar,I-Pace,SUV,jpj,jip,61,2022,2025
+Jaguar,F-Type,,,motokar,60,2008,2025
+Jaguar,E-Type,,,motokar,29,2001,2025
+Tata,TELCOLINE,Pickup,jpj,pick_up,2524,2000,2012
+Tata,XENON,Pickup,jpj,pick_up,40,2015,2022
+Leapmotor,C10,SUV,jpj,jip,1321,2024,2026
+Leapmotor,B10,SUV,jpj,jip,1056,2025,2026
+Jinbei,Era,Van,curated,window_van,2128,2009,2022
+Jinbei,Haise,Van,jpj,window_van,237,2009,2023
+Fiat,Punto,Hatchback,curated,motokar,926,2000,2016
+Fiat,Ulysse,MPV,curated,window_van,407,2000,2015
+Fiat,Coupe,,,motokar,251,2000,2011
+Fiat,Multipla,MPV,jpj,motokar_pelbagai_utiliti,204,2002,2015
+Fiat,Marea,,,motokar,124,2000,2006
+Fiat,Bravo,,,motokar,76,2000,2012
+Fiat,Panda,,,motokar,60,2004,2013
+Fiat,Uno,,,motokar,55,2000,2007
+Fiat,500,,,motokar,45,2002,2026
+Fiat,Brava,,,motokar,44,2000,2002
+Fiat,Abarth 595,,,motokar,43,2012,2026
+Fiat,Doblo,Van,jpj,window_van,17,2003,2014
+Fiat,Abarth 500,,,motokar,14,2012,2020
+Fiat,Abarth 695,,,motokar,12,2013,2026
+Fiat,Nuova 500,,,motokar,10,2001,2005
+Ferrari,F430,Coupe,curated,motokar,365,2005,2026
+Ferrari,488,,,motokar,293,2016,2026
+Ferrari,458,,,motokar,283,2003,2024
+Ferrari,F8,,,motokar,179,2020,2026
+Ferrari,Roma,,,motokar,111,2021,2026
+Ferrari,360,,,motokar,101,2000,2025
+Ferrari,812,,,motokar,97,2018,2026
+Ferrari,296,,,motokar,74,2023,2026
+Ferrari,California,,,motokar,60,2009,2019
+Ferrari,Purosangue,SUV,jpj,jip,58,2024,2026
+Ferrari,SF90,,,motokar,57,2013,2026
+Ferrari,F12,,,motokar,44,2013,2026
+Ferrari,599,,,motokar,43,2007,2015
+Ferrari,Portofino,,,motokar,31,2018,2025
+Ferrari,12Cilindri,,,motokar,18,2025,2026
+Ferrari,FF,,,motokar,14,2013,2024
+Ferrari,GTC4Lusso,,,motokar,11,2018,2025
+Bentley,Continental GT,Coupe,curated,motokar,727,2003,2026
+Bentley,Continental Flying Spur,Sedan,curated,motokar,664,2005,2026
+Bentley,Bentayga,SUV,jpj,jip,303,2016,2026
+Bentley,Mulsanne,,,motokar,64,2007,2025
+Bentley,Arnage,,,motokar,14,2000,2024
+Lamborghini,Urus,SUV,jpj,jip,757,2018,2026
+Lamborghini,Huracan,Coupe,curated,motokar,409,2008,2026
+Lamborghini,Aventador,,,motokar,281,2012,2026
+Lamborghini,Gallardo,,,motokar,195,2005,2025
+Lamborghini,Murcielago,,,motokar,50,2002,2015
+Lamborghini,Revuelto,,,motokar,31,2024,2026
+Denza,D9,MPV,curated,window_van,1579,2025,2026
+Denza,Z9GT,,,motokar,106,2026,2026
+Denza,B8,SUV,jpj,jip,14,2026,2026
+King Long Xiamen,Placer,Van,curated,window_van,1485,2010,2025
+King Long Xiamen,Kingo L,Van,jpj,window_van,95,2011,2019
+Daihatsu,Gran Max,Van,jpj,window_van,271,2010,2024
+Daihatsu,Charade,,,motokar,252,2000,2016
+Daihatsu,Move,Van,jpj,window_van,252,2007,2026
+Daihatsu,Hijet,Pickup,jpj,pick_up,247,2000,2018
+Daihatsu,Taft,SUV,jpj,jip,247,2022,2026
+Daihatsu,Copen,,,motokar,95,2002,2026
+Daihatsu,Tanto,Van,jpj,window_van,83,2017,2026
+Daihatsu,Delta,Pickup,jpj,pick_up,51,2000,2005
+Daihatsu,Mira,,,motokar,30,2014,2026
+Daihatsu,Move Canbus,Van,jpj,window_van,17,2022,2026
+Daihatsu,Wake,Van,jpj,window_van,11,2022,2026
+Alfa Romeo,156,Sedan,curated,motokar,575,2000,2013
+Alfa Romeo,147,Hatchback,curated,motokar,309,2001,2019
+Alfa Romeo,146,,,motokar,189,2000,2003
+Alfa Romeo,159,,,motokar,186,2009,2024
+Alfa Romeo,166,,,motokar,68,2000,2008
+Alfa Romeo,Giulietta,,,motokar,68,2011,2026
+Alfa Romeo,Giulia,,,motokar,50,2017,2026
+Alfa Romeo,GT,,,motokar,27,2005,2018
+Alfa Romeo,Spider,,,motokar,21,2000,2019
+Alfa Romeo,Mito,,,motokar,19,2009,2015
+Alfa Romeo,Stelvio,SUV,jpj,jip,12,2020,2026
+Alfa Romeo,145,,,motokar,11,2000,2006
+Alfa Romeo,164,,,motokar,10,2000,2009
+Alfa Romeo,4C,,,motokar,10,2015,2024
+Farid,Placer-X,Van,curated,window_van,1258,2011,2024
+Maserati,Ghibli,Sedan,curated,motokar,406,2014,2026
+Maserati,Levante,SUV,jpj,jip,370,2017,2026
+Maserati,Quattroporte,,,motokar,148,2003,2026
+Maserati,GranTurismo,,,motokar,145,2008,2025
+Maserati,Grecale,SUV,jpj,jip,78,2023,2026
+Maserati,MC20,,,motokar,17,2022,2026
+Maserati,3200 GT,,,motokar,15,2000,2005
+Maserati,GranCabrio,,,motokar,15,2011,2025
+Joylong,Era Commuter,Van,curated,window_van,780,2011,2021
+Joylong,A-Series,Van,jpj,window_van,176,2010,2016
+Jeep,Wrangler,SUV,jpj,jip,809,2000,2026
+Jeep,Cherokee,SUV,jpj,jip,110,2000,2026
+Jeep,Compass,SUV,jpj,jip,10,2014,2022
+Mahindra,Scorpio,MPV,jpj,motokar_pelbagai_utiliti,828,2005,2015
+TQ Wuling,Bingo,Hatchback,curated,motokar,788,2025,2026
+Lotus,Eletre,SUV,jpj,jip,298,2023,2026
+Lotus,Elise,,,motokar,182,2000,2025
+Lotus,Exige,,,motokar,95,2008,2024
+Lotus,Evora,,,motokar,69,2010,2026
+Lotus,Emeya,,,motokar,55,2024,2026
+Lotus,Emira,,,motokar,55,2023,2026
+Lotus,Europa,,,motokar,22,2007,2014
+Rolls Royce,Ghost,Sedan,curated,motokar,323,2010,2026
+Rolls Royce,Cullinan,SUV,jpj,jip,142,2019,2026
+Rolls Royce,Phantom,,,motokar,87,2002,2026
+Rolls Royce,Wraith,,,motokar,61,2014,2026
+Rolls Royce,Spectre,,,motokar,43,2024,2026
+Rolls Royce,Silver Shadow,,,motokar,38,2000,2026
+Rolls Royce,Silver Spur,,,motokar,28,2001,2018
+Rolls Royce,Silver Spirit,,,motokar,23,2000,2024
+Rolls Royce,Dawn,,,motokar,11,2016,2026
+Rolls Royce,Silver Cloud,,,motokar,11,2010,2026
+Daimler,Vigus,Pickup,jpj,pick_up,741,2021,2026
+Daimler,4.2,,,motokar,15,2006,2013
+Infiniti,Q50,,,motokar,299,2014,2019
+Infiniti,FX37,SUV,jpj,jip,115,2011,2015
+Infiniti,QX70,SUV,jpj,jip,114,2013,2018
+Infiniti,Q70,,,motokar,43,2014,2018
+Infiniti,M25,,,motokar,32,2012,2014
+Infiniti,EX37,SUV,jpj,jip,24,2011,2014
+Infiniti,QX50,SUV,jpj,jip,14,2013,2015
+Infiniti,QX80,SUV,jpj,jip,12,2015,2019
+Infiniti,QX70S,SUV,jpj,jip,10,2014,2016
+Dong Feng,Box E3,Hatchback,curated,motokar,560,2024,2026
+Dong Feng,Vigo,SUV,jpj,jip,50,2026,2026
+Dong Feng,007,,,motokar,34,2026,2026
+Dong Feng,Box E2,,,motokar,10,2025,2025
+Skoda,Octavia,Sedan,curated,motokar,346,2002,2013
+Skoda,Fabia,,,motokar,185,2002,2012
+Skoda,Superb,,,motokar,113,2003,2014
+Skoda,Roomster,,,motokar,10,2008,2010
+Go Auto,Yukon XL,SUV,curated,window_van,608,2018,2026
+Neta,V,SUV,curated,motokar,406,2023,2026
+Neta,X,SUV,jpj,jip,178,2024,2026
+Xiamen,Mini Commuter Van,Van,curated,window_van,390,2013,2025
+LMG,Trekker,Pickup,jpj,pick_up,383,2007,2018
+Aston Martin,Vantage,,,motokar,99,2007,2026
+Aston Martin,DB11,,,motokar,56,2017,2026
+Aston Martin,DB9,,,motokar,53,2005,2016
+Aston Martin,DBX,SUV,jpj,jip,50,2020,2026
+Aston Martin,DBS,,,motokar,42,2010,2026
+Aston Martin,Rapide,,,motokar,35,2010,2023
+Aston Martin,Vanquish,,,motokar,26,2004,2025
+Aston Martin,DB12,,,motokar,17,2024,2026
+Hummer,H3,SUV,jpj,jip,240,2007,2017
+Hummer,H2,SUV,jpj,jip,136,2004,2026
+Opel,Zafira,MPV,jpj,motokar_pelbagai_utiliti,311,2000,2012
+Opel,Omega,,,motokar,17,2000,2010
+Opel,Astra,,,motokar,16,2000,2016
+Opel,Calais,,,motokar,13,2000,2003
+Opel,Vectra,,,motokar,12,2000,2006
+Changan,CHANGAN,,,motokar,171,2009,2014
+Changan,CM8,Van,jpj,window_van,154,2008,2013
+Changan,CV6,,,motokar,38,2009,2010
+Mitsuoka,Cute,,,motokar,151,2003,2018
+Mitsuoka,LX460,SUV,jpj,jip,82,2017,2025
+Mitsuoka,Viewt,,,motokar,23,2004,2018
+Mitsuoka,Galue,,,motokar,22,2000,2022
+Mitsuoka,Ryoga,,,motokar,15,2000,2009
+Mitsuoka,Harrier,,,motokar,14,2005,2005
+Mitsuoka,Nouera,,,motokar,13,2005,2024
+Mitsuoka,Le-Seyde,,,motokar,12,2006,2018
+Daewoo,Tacuma 2.0,MPV,jpj,motokar_pelbagai_utiliti,316,2002,2005
+McLaren,720S,,,motokar,118,2018,2026
+McLaren,570S,,,motokar,50,2016,2026
+McLaren,600LT,,,motokar,33,2019,2024
+McLaren,650S,,,motokar,23,2014,2021
+McLaren,765LT,,,motokar,22,2021,2026
+McLaren,MP4,,,motokar,20,2012,2018
+McLaren,GT,,,motokar,19,2020,2026
+McLaren,570GT,,,motokar,18,2020,2024
+McLaren,750S,,,motokar,10,2024,2025
+Higer,H5C,Van,jpj,window_van,262,2021,2026
+Higer,G6C,Van,jpj,window_van,43,2016,2022
+Maxus,V80,Van,jpj,window_van,256,2025,2026
+Maxus,V90,Van,jpj,window_van,27,2025,2026
+Bison,Savanna,Pickup,jpj,pick_up,277,2013,2026
+Boon Koon,Van,Van,jpj,window_van,268,2018,2026
+BAW,BJ6520,Van,jpj,window_van,141,2011,2023
+BAW,BJ6550,Van,jpj,window_van,80,2015,2025
+Jaecoo,J5,SUV,jpj,jip,161,2026,2026
+Jaecoo,J7,SUV,jpj,jip,52,2026,2026
+MG Rover,75,,,motokar,108,2004,2006
+MG Rover,TF,,,motokar,44,2004,2005
+MG Rover,ZT,,,motokar,44,2004,2007
+GAC Aion,Y Plus Premium,SUV,jpj,jip,100,2024,2026
+GAC Aion,Y Plus Standard,SUV,jpj,jip,94,2024,2026
+Rover,800,,,motokar,52,2001,2012
+Rover,600,,,motokar,47,2000,2008
+Rover,75,,,motokar,40,2001,2006
+Rover,ZT 180,,,motokar,14,2004,2006
+Rover,400,,,motokar,13,2001,2016
+Rover,R75,,,motokar,13,2004,2005
+Saab,9-3,,,motokar,109,2000,2022
+Saab,9-5,,,motokar,52,2000,2018
+Saab,9000,,,motokar,14,2001,2012
+ZXAuto,Pickup,Pickup,jpj,pick_up,167,2011,2025
+Yangtse,WG6600CQ4,Van,jpj,window_van,136,2016,2025
+Yangtse,WG6540CQ4,Van,jpj,window_van,25,2016,2020
+Chrysler,Jeep Wrangler,SUV,jpj,jip,67,2010,2024
+Chrysler,300,,,motokar,45,2007,2023
+Chrysler,PT Cruiser,,,motokar,20,2000,2022
+Huanghai,Plutus,Pickup,jpj,pick_up,116,2012,2022
+Pinzgauer,718,SUV,jpj,jip,58,2011,2018
+Pinzgauer,716,SUV,jpj,jip,57,2009,2019
+Foday,NHQ 102,Pickup,jpj,pick_up,103,2013,2025
+JAC,T9,Pickup,jpj,pick_up,101,2025,2026
+Borgward,BX5,,,motokar,86,2018,2023
+Shineray,X30L,Van,jpj,window_van,75,2017,2026
+TD Cars,TD2000,,,motokar,67,2000,2019
+DS Automobiles,DS 7,SUV,jpj,jip,64,2019,2022
+Dodge,Challenger,,,motokar,30,2013,2026
+Dodge,Charger,,,motokar,11,2010,2026
+Dodge,Nitro,SUV,jpj,jip,11,2012,2017
+JMS,Vigus,Pickup,jpj,pick_up,51,2024,2026
+Hicom,Perkasa,Pickup,jpj,pick_up,44,2000,2009
+Mercedes-Maybach,S-Class,,,motokar,32,2016,2025
+Mercedes-Maybach,GLS,SUV,jpj,jip,10,2022,2026
+Brabus,B50,,,motokar,20,2015,2015
+Brabus,B40,,,motokar,13,2015,2015
+Omoda,C7,SUV,jpj,jip,31,2026,2026
+Bufori Malaysia,MKII,,,motokar,12,2001,2018
+Bufori Malaysia,MKIII,,,motokar,11,2007,2026
+Golden Dragon,X5,Van,jpj,window_van,16,2024,2024
+Cadillac,Escalade,SUV,jpj,jip,15,2011,2026
+Iveco,Daily,Van,jpj,window_van,12,2003,2006
+DFSK,Glory,SUV,jpj,jip,11,2020,2022
