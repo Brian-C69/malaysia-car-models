@@ -75,7 +75,7 @@ A `<datalist>` still accepts anything typed, so a car that is not on the list is
 
 ![Every body type in every JPJ colour](icons/preview.png)
 
-`icons/car-icons.js` draws a side view of each body type in any colour, so a red SUV shows as a red
+`icons/car-icons.js` draws a front three-quarter view of each body type in any colour, so a red SUV shows as a red
 SUV. It is one small file with no dependencies, and the drawings are SVG, so they stay sharp at any
 size.
 

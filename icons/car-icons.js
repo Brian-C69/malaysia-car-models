@@ -1,4 +1,4 @@
-// Side-view car drawings, one per body type, painted in any colour.
+// Front three-quarter car drawings, one per body type, painted in any colour.
 //
 //   import { carSvg, colourHex } from './car-icons.js';
 //   el.innerHTML = carSvg('SUV', 'red');        // a red SUV
@@ -28,11 +28,11 @@ export function colourHex(colour) {
 }
 
 // Each shape: the paint (body), the glass, the wheels [x, y, r], and where the lights sit.
-// viewBox is 0 0 120 46; the ground is at y = 45.
+// Side coordinates are projected into the shared three-quarter view below.
 const SHAPES = {
     sedan: {
-        body: 'M8,34 L8,27 Q9,23 16,22 L34,20 L46,11 Q48,10 52,10 L76,10 Q80,10 83,12 L94,20 L108,22 Q114,23 114,28 L114,34 Q114,36 112,36 L100,36 A8,8 0 0 0 84,36 L36,36 A8,8 0 0 0 20,36 L10,36 Q8,36 8,34 Z',
-        glass: ['M38,20 L47.5,12.5 L63,12.5 L63,20 Z', 'M66,20 L66,12.5 L78,12.5 Q81,12.5 83,14 L91,20 Z'],
+        body: 'M8,34 L8,27 Q9,23 16,22 L31,20 Q44,8 57,8 L69,8 Q80,9 94,20 L108,22 Q114,23 114,28 L114,34 Q114,36 112,36 L100,36 A8,8 0 0 0 84,36 L36,36 A8,8 0 0 0 20,36 L10,36 Q8,36 8,34 Z',
+        glass: ['M37,20 Q48,10.5 58,10.5 L64,10.5 L64,20 Z', 'M66,20 L66,10.5 Q77,10.5 90,20 Z'],
         wheels: [[28, 37, 6.5], [92, 37, 6.5]], head: [111, 25], tail: [9.5, 26],
     },
     hatchback: {
@@ -79,6 +79,28 @@ const SHAPES = {
 };
 export const BODY_TYPES = ['Sedan', 'Hatchback', 'SUV', 'MPV', 'Pickup', 'Van', 'Coupe', 'Convertible', 'Wagon'];
 
+// Roof edge and windshield base in side coordinates, from rear to front.
+const ROOFLINES = {
+    sedan: [[31, 20], [55, 8], [72, 8], [94, 20]],
+    hatchback: [[17, 19], [28, 10], [68, 10], [84, 20]],
+    suv: [[8, 14], [14, 7], [77, 6], [90, 17]],
+    mpv: [[8, 12], [15, 6], [76, 6], [100, 20]],
+    pickup: [[46, 20], [51, 6], [78, 6], [92, 18]],
+    van: [[6, 8], [10, 4], [90, 4], [100, 18]],
+    coupe: [[30, 21], [53, 11], [73, 11], [92, 21]],
+    convertible: [[74, 22], [80.5, 13], [82.5, 13], [78, 22]],
+    wagon: [[8, 15], [13, 10], [78, 10], [94, 20]],
+};
+
+const sidePoint = ([x, y]) => [x * .87 + 5, y + x * .12 + 9];
+const across = ([x, y], width = 26) => [x + width, y - width * .44];
+const polygon = (points, fill, opacity = 1) =>
+    `<polygon points="${points.map(point => point.map(n => n.toFixed(2)).join(',')).join(' ')}" fill="${fill}" opacity="${opacity}"/>`;
+const panel = (near, far, fill, shade) => {
+    const points = [...near, ...far.slice().reverse()];
+    return polygon(points, fill) + polygon(points, shade > 0 ? '#fff' : '#101721', Math.abs(shade));
+};
+
 const escAttr = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 /** An <svg> string of a car of this body type in this colour. */
@@ -87,16 +109,50 @@ export function carSvg(bodyType, colour, { title } = {}) {
     const s = SHAPES[type] || SHAPES.sedan;
     const paint = colour === 'currentColor' ? colour : colourHex(colour) || '#9ca3af';
     const label = title ?? [String(colour || '').trim(), SHAPES[type] ? bodyType : 'car'].filter(Boolean).join(' ');
+    const [rearBase, rearRoof, frontRoof, frontBase] = (ROOFLINES[type] || ROOFLINES.sedan).map(sidePoint);
+    const frontX = s.head[0] + 3;
+    const nose = sidePoint([frontX, s.head[1] - 3]);
+    const bumper = sidePoint([frontX, s.wheels[1][1] - 2]);
+    const roofFar = point => across(point, 21);
+    const noseFar = across(nose);
+    const bumperFar = across(bumper);
+    const tailTop = sidePoint([s.tail[0], s.tail[1] - 4]);
     const parts = [
-        `<ellipse cx="60" cy="44.5" rx="54" ry="1.6" fill="#000" opacity=".14"/>`,
-        `<path d="${s.body}" fill="${paint}" stroke="#000" stroke-opacity=".38" stroke-width=".9" stroke-linejoin="round"/>`,
-        s.rails ? `<rect x="18" y="4.6" width="52" height="1.6" rx=".8" fill="#2b2b2b"/>` : '',
-        s.bed ? `<path d="${s.bed}" stroke="#000" stroke-opacity=".35" stroke-width="1.2"/>` : '',
-        ...s.glass.map((d) => `<path d="${d}" fill="#1f2a37" fill-opacity=".82"/>`),
+        '<ellipse cx="73" cy="53" rx="62" ry="7" transform="rotate(-6 73 53)" fill="#101721" opacity=".16"/>',
+        ...s.wheels.map(([x, y, r]) => {
+            const [cx, cy] = across(sidePoint([x, y]), 23);
+            return `<ellipse cx="${cx}" cy="${cy}" rx="${r * .82}" ry="${r}" fill="#202731"/>`;
+        }),
+        panel([tailTop, rearBase], [across(tailTop), across(rearBase)], paint, -.07),
+        type === 'pickup' || type === 'convertible'
+            ? polygon([sidePoint([type === 'pickup' ? 9 : 35, 21]), rearBase, across(rearBase, 20), across(sidePoint([type === 'pickup' ? 9 : 35, 21]), 20)], '#29343e')
+            : '',
+        type === 'convertible' ? '' : panel([rearBase, rearRoof, frontRoof], [across(rearBase), roofFar(rearRoof), roofFar(frontRoof)], paint, .22),
+        type === 'convertible' ? '' : polygon(
+            [rearRoof, frontRoof, roofFar(frontRoof), roofFar(rearRoof)], '#243340'
+        ),
+        panel([frontRoof, frontBase], [roofFar(frontRoof), across(frontBase)], '#243340', .13),
+        polygon([frontRoof, roofFar(frontRoof), across(frontBase, 19), across(frontBase, 13)], '#c0e6f7', .14),
+        panel([frontBase, nose], [across(frontBase), noseFar], paint, .25),
+        `<g transform="matrix(.87 .12 0 1 5 9)">`,
+        `<path d="${s.body}" fill="${paint}" stroke="#101721" stroke-opacity=".54" stroke-width=".9" stroke-linejoin="round"/>`,
+        `<path d="${s.body}" fill="#101721" opacity=".10"/>`,
+        s.rails ? '<rect x="18" y="4.6" width="52" height="1.6" rx=".8" fill="#303740"/>' : '',
+        s.bed ? `<path d="${s.bed}" stroke="#101721" stroke-opacity=".55" stroke-width="1.25"/>` : '',
+        `<path d="M${s.tail[0] + 4},${Math.max(23, s.head[1] - 1)} H${s.head[0] - 5}" stroke="#fff" stroke-opacity=".32" stroke-width=".65"/>`,
+        `<path d="M${s.wheels[0][0] + 10},${s.wheels[0][1] - 3} H${s.wheels[1][0] - 10}" stroke="#161e27" stroke-opacity=".44" stroke-width="1.1"/>`,
+        ...s.glass.map(d => `<path d="${d}" fill="#2a3b4c" stroke="#9db2c0" stroke-opacity=".45" stroke-width=".45"/>`),
         s.extras || '',
-        `<ellipse cx="${s.head[0]}" cy="${s.head[1]}" rx="2.2" ry="1.4" fill="#fff5cc" stroke="#000" stroke-opacity=".25" stroke-width=".5"/>`,
-        `<rect x="${s.tail[0] - 1}" y="${s.tail[1] - 1.6}" width="2.2" height="3.2" rx=".8" fill="#c81e1e"/>`,
-        ...s.wheels.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#1f2328"/><circle cx="${x}" cy="${y}" r="${(r * 0.5).toFixed(2)}" fill="#a3a9b3"/><circle cx="${x}" cy="${y}" r="${(r * 0.16).toFixed(2)}" fill="#4b5058"/>`),
+        `<rect x="${s.tail[0] - 1}" y="${s.tail[1] - 1.6}" width="3.2" height="2.6" rx=".7" fill="#d73743"/>`,
+        ...s.wheels.map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r * .91}" ry="${r}" fill="#171d24"/><ellipse cx="${x}" cy="${y}" rx="${r * .56}" ry="${r * .61}" fill="#9daab5" stroke="#58646e" stroke-width=".8"/><ellipse cx="${x}" cy="${y}" rx="${r * .22}" ry="${r * .24}" fill="#37434e"/>`),
+        '</g>',
+        panel([nose, bumper], [noseFar, bumperFar], paint, -.32),
+        `<path d="M${bumper[0] + 3},${bumper[1] - 2} L${bumperFar[0] - 2},${bumperFar[1] - 2}" stroke="#18222c" stroke-width="1.6" stroke-linecap="round"/>`,
+        `<path d="M${nose[0] + 1},${nose[1] + 2} L${noseFar[0] - 1},${noseFar[1] + 2}" stroke="#d7eaf6" stroke-opacity=".65" stroke-width=".75"/>`,
+        ...[1, 18].map(offset => {
+            const [x, y] = across(nose, offset);
+            return `<path d="M${x},${y + 2} l7,-3.08" stroke="#f2fcff" stroke-width="1.45" stroke-linecap="round"/>`;
+        }),
     ];
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 46" role="img" aria-label="${escAttr(label)}"><title>${escAttr(label)}</title>${parts.join('')}</svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 65" role="img" aria-label="${escAttr(label)}"><title>${escAttr(label)}</title>${parts.join('')}</svg>`;
 }
