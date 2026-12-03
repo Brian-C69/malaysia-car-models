@@ -25,6 +25,7 @@ automatically.
 | `data/body-types.json` | The body types used, and how JPJ's categories map to them. |
 | `curation/body-types.json` | The hand-checked body types (see below). |
 | `scripts/build.py` | Rebuilds `data/` from the source. |
+| `icons/` | Side-view car drawings for every body type, painted in any colour (see below). |
 
 ### `cars.json`
 
@@ -70,6 +71,27 @@ model.addEventListener('change', () => { const t = cars[make.value]?.[model.valu
 
 A `<datalist>` still accepts anything typed, so a car that is not on the list is never blocked.
 
+## Car pictures
+
+![Every body type in every JPJ colour](icons/preview.png)
+
+`icons/car-icons.js` draws a side view of each body type in any colour, so a red SUV shows as a red
+SUV. It is one small file with no dependencies, and the drawings are SVG, so they stay sharp at any
+size.
+
+```js
+import { carSvg } from './car-icons.js';
+el.innerHTML = carSvg('SUV', 'red');           // a JPJ colour word, an English name or a #hex
+el.innerHTML = carSvg(type, 'Pearl White');     // the last colour word it knows wins: white
+```
+
+- An unknown or empty body type draws a sedan; an unknown colour draws it grey.
+- The picture has a title and `aria-label` such as "red SUV".
+- `icons/svg/<type>.svg` are the same nine drawings as plain files. Each one is painted with
+  `currentColor`, so when you put it inline in a page, CSS `color` sets the paint.
+- `node scripts/build-icons.mjs` writes `icons/svg/` and `icons/preview.html` again after a change
+  to the drawings.
+
 ## How it is made
 
 1. `scripts/build.py` downloads JPJ's yearly registration files (`cars_<year>.parquet`) from
@@ -110,6 +132,6 @@ build, and send the change. The build refuses a body type that is not in the lis
   under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This derived data and the
   curated body types are also shared under CC BY 4.0. If you use it, credit JPJ / data.gov.my as
   the source.
-- **Code** (`scripts/`): MIT, see `LICENSE`.
+- **Code and drawings** (`scripts/`, `icons/`): MIT, see `LICENSE`.
 
 This project is not affiliated with JPJ or data.gov.my.
